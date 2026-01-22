@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 20px;
+  text-align: center;   /* centers all text */
+}
+
+h1 {
+  color: #2c3e50;
+}
+
+h2, h3 {
+  color: #34495e;
+}
+
+img {
+  display: block;
+  margin: 10px auto;   /* centers the image */
+  border-radius: 10px;
+}
+
+p, li {
+  font-size: 16px;
+  color: #333;
+}
+
+ul {
+  list-style-position: inside; /* centers bullet points */
+  padding: 0;
+}
+
+hr {
+  border: 1px solid #ccc;
+  margin: 20px 0;
+}
+
+.container {
+  background-color: white;
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;        /* centers the whole box */
+  border-radius: 10px;
+}
